@@ -119,3 +119,8 @@ None
 * float YDelta
 ## Methods
 None
+
+# Notes
+## Borders
+Border (int) : Top=1, Bottom=2, Left=4 and Right=8
+Make the sum of the wanted borders Example: all=1+2+3+4 = 15, Top&Bottom=1+2=3
