@@ -21,7 +21,7 @@ When constructed, a report has these 4 Arial-based styles:
 * Header2 (14px)
 * DefaultStyle (12px)
 * SmallStyle (8px)
-You can adapt and replace tem and use the styles on the text and table object.
+You can adapt and replace them and use the styles on the text and table object. By default, the defaul
 
 `myPdf.Header2.IsBold=true;  //Makes the header2 style bold by default`  
 
