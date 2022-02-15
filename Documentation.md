@@ -38,7 +38,7 @@ Assign the section to the reports 'PageLayout' property. The objects in the sect
 ## Vertical position
 **Important** : the base position 0,0 of a page is the lower left corner!
 
-A polar pdf keeps track of the current vertical position on the page and will start an object at that position if the object doen't have a Y position specified.
+A polar pdf keeps track of the current vertical position on the page and will start an object at that position if the object doesn't have a Y position specified.
 
 The current vertical position is lowered each time an object is rendered and if needed a new page is generated.
 
