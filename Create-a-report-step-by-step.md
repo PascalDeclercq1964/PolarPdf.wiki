@@ -1,5 +1,5 @@
 Create an instance of PolarPdf and put a title with X=50 pixels  
-`            PolarPdf.PolarPdf myPdf = new PolarPdf.PolarPdf();
+`            PolarPdf.PolarPdf myPdf = new PolarPdf.PolarPdf();  
             myPdf.Add("My first polar pdf report", 50);`
 
 
