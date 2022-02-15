@@ -32,24 +32,90 @@
 
 # ImageObject
 ## Properties
+* System.Drawing.Image Image
+* byte[] ImageAsArray
+* float X
+* float? Y
+* float Width
 ## Methods
+* ImageObject SetPosition(float X, float? Y, float Width)
 
 # LineObject
 ## Properties
+* float X
+* float Y
+* float? XTo
+* float? YTo
+* float LineWidth
+* iText.Kernel.Colors.Color Color
 ## Methods
+* LineObject SetPosition(float X, float Y, float? Xto, float? YTo)
+* LineObject Set(float LineWitdh, iText.Kernel.Colors.Color Color)
 
 # NewPageObject
 ## Properties
+None
 ## Methods
+None
 
 # PageNumberObject
 ## Properties
+* string Template  - default = 'Page {0}' - adapt it to your needs
+* float X
+* float Y
 ## Methods
 
-# REctangleObject
+# RectangleObject
 ## Properties
+* float X
+* float Y
+* float XTo
+* float YTo
+* float LineWidth
+* iText.Kernel.Colors.Color LineColor
+* iText.Kernel.Colors.Color FillColor
+* int Borders
 ## Methods
 
-# ImageObject
+# SectionObject
 ## Properties
+None
 ## Methods
+* SectionObject Add(IPdfObject pdfElement)
+* SectionObject Add(string Text, float X, float Y , Style Style = null, iText.Layout.Properties.TextAlignment TextAlignment = TextAlignment.LEFT)
+
+# TableObject
+## Properties
+* IEnumerable<object> DataSource
+* float? Y
+* string Tabs
+* Style Style
+* object[] HeaderTexts
+* Style HeaderStyle
+* int HeaderBorders
+* object[] FooterTexts
+* Style FooterStyle
+* int FooterBorders
+* bool RepeatHeaderOnNewPage
+## Methods
+* TableObject SetHeaders(object[] Texts, Style Style=null, int? Borders=null)
+* TableObject SetFooters(object[] Texts, Style Style = null, int? Borders=null)
+* TableObject SetTabs(string Tabs)
+* TableObject SetStyle(Style Style)
+* TableObject SetDataSource(IEnumerable<object> Data)
+* TableObject Set(bool? RepeatHeaderOnNewPage=null)
+* TableObject SetPosition(float? Y=null)
+# TextObject
+## Properties
+* float X
+* float? Y
+* Style Style
+* string Text
+* iText.Layout.Properties.TextAlignment TextAlignment
+## Methods
+None
+# VerticalSkipObject
+## Properties
+* float YDelta
+## Methods
+None
